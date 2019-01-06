@@ -6,3 +6,6 @@ Each tag of the repo is published through PC.
 
 ## Local versions
 Use a [portable version of Sublime Text](https://www.sublimetext.com/3) to install specific versions of the package before publishing them. The plugin can be packaged for installation using the [Create Package command](https://packagecontrol.io/docs/creating_package_files). Copy the *.sublime-package* file into the *Installed Packages* directory to install it.
+
+## Importing modules from Plugin
+The plugin will be placed in another layer of scope based on the plugin name that is chosen in PC. Make sure to use a plugin name with Python-importable characters (`[a-zA-Z_]` works without a hassle). E.g. if the plugin is called *word_highlighter* and it has python modules in the root folder, then the modules can be imported using `import word_highlighter.module_name`.
