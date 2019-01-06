@@ -13,4 +13,4 @@ The plugin will be placed in another layer of scope based on the plugin name tha
 ## Accessing resources in plugin
 Since the plugin is packaged in a *.sublime-package* file, its resources cannot be read as regular files. The package file is really a .zip-file and could be read by unzipping it - but then you would have to know if the plugin is installed as a *.sublime-package* file or as an extracted resource.
 
-Instead, we can use the `sublime.load_resource` function, which returns the content of the file. However, this means that we will not get the meta-data of the file (for example the modification date).
+Instead, we can use the [`sublime.load_resource`](https://www.sublimetext.com/docs/3/api_reference.html#sublime) function, which returns the content of the file. However, this means that we will not get the meta-data of the file (for example the modification date).
